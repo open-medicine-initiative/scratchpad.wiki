@@ -1,10 +1,10 @@
 | name | concept and functions | costs | third-party interests |
 | ---- | --------------------- |:-----:|:---------------------:|
-|[Patients like me](../isssues/15)|Management of personal health record and social network for patients providing lots of statistics.|free|partners with pharma industry|
-|[Cure Together](../isssues/9)|Crowd-based statistical information on symptoms, conditions and treatments. |free|social business|
-|[CrowdMed](../isssues/4)|Crowd-sourced approach to diagnosing difficult medical cases.|prices on individual cases|???|
-|[CureCrowd](../isssues/5)|Crowd-sourced and survey based search engine for medical conditions.|free|???|
-|[Name](link)|To be continued.... More info [here](../isssues/11)|...|...|
+|[Patients like me](../issues/15)|Management of personal health record and social network for patients providing lots of statistics.|free|partners with pharma industry|
+|[Cure Together](../issues/9)|Crowd-based statistical information on symptoms, conditions and treatments. |free|social business|
+|[CrowdMed](../issues/4)|Crowd-sourced approach to diagnosing difficult medical cases.|prices on individual cases|???|
+|[CureCrowd](../issues/5)|Crowd-sourced and survey based search engine for medical conditions.|free|???|
+|[Name](link)|To be continued.... More info [here](../issues/11)|...|...|
 
 
 ## Interesting Links

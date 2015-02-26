@@ -1,16 +1,9 @@
-The use of IT in medical services is common practice for decades but with the emergence of internet technologies and the continuous advances in computer hard- and software systems, many new ways of application to medicine arise.
-
-<a name="landscape"></a>
-## eHealth landscape
-The ability to cheaply store and process huge amounts of data makes it possible to create medical services without the need of millions of financing. A great variety of projects exist, some of which are listed below.
-
-
 | name | concept and functions | costs | third-party interests |
 | ---- | --------------------- |:-----:|:---------------------:|
-|[Patients like me](http://www.patientslikeme.com)|Management of personal health record and social network for patients providing lots of statistics. More info [here](../isssues/11)|free|partners with pharma industry|
-|[Cure Together](http://curetogether.com)|Crowd-based statistical information on symptoms, conditions and treatments. More info [here](../isssues/23)|free|social business|
-|[CrowdMed](http://crowdmed.com)|Crowd-sourced approach to diagnosing difficult medical cases. More info [here](../isssues/18)|prices on individual cases|???|
-|[CureCrowd](http://curecrowd.com)|Crowd-sourced and survey based search engine for medical conditions. More info [here](../isssues/19)|free|???|
+|[Patients like me](../isssues/15)|Management of personal health record and social network for patients providing lots of statistics.|free|partners with pharma industry|
+|[Cure Together](../isssues/9)|Crowd-based statistical information on symptoms, conditions and treatments. |free|social business|
+|[CrowdMed](../isssues/4)|Crowd-sourced approach to diagnosing difficult medical cases.|prices on individual cases|???|
+|[CureCrowd](../isssues/5)|Crowd-sourced and survey based search engine for medical conditions.|free|???|
 |[Name](link)|To be continued.... More info [here](../isssues/11)|...|...|
 
 
